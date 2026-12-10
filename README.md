@@ -67,70 +67,21 @@ Meu jeito de trabalhar é medir antes de mexer: ler o slow log, comparar o antes
 
 ### Integrações em que já trabalhei
 
-<table>
-  <tr>
-    <td><b>Pagamentos</b></td>
-    <td>
-      <img src="assets/integracoes/erede.png" width="32" height="32" alt="e.Rede" title="e.Rede">&nbsp;
-      <img src="assets/integracoes/pagarme.png" width="32" height="32" alt="Pagar.me (cartão e PIX)" title="Pagar.me (cartão e PIX)">&nbsp;
-      <img src="assets/integracoes/getnet.png" width="32" height="32" alt="Getnet" title="Getnet">
-    </td>
-  </tr>
-  <tr>
-    <td><b>Fiscal e ERP</b></td>
-    <td>
-      <img src="assets/integracoes/sefaz.png" width="32" height="32" alt="SEFAZ (NF-e)" title="SEFAZ (NF-e)">&nbsp;
-      <img src="assets/integracoes/bling.png" width="32" height="32" alt="Bling" title="Bling">&nbsp;
-      <img src="assets/integracoes/omie.png" width="32" height="32" alt="Omie" title="Omie">
-    </td>
-  </tr>
-  <tr>
-    <td><b>E-commerce</b></td>
-    <td>
-      <img src="assets/integracoes/magento.svg" width="32" height="32" alt="Magento" title="Magento">&nbsp;
-      <img src="assets/integracoes/nuvemshop.png" width="32" height="32" alt="Nuvemshop" title="Nuvemshop">
-    </td>
-  </tr>
-  <tr>
-    <td><b>Frete</b></td>
-    <td>
-      <img src="assets/integracoes/correios.png" width="32" height="32" alt="Correios" title="Correios">&nbsp;
-      <img src="assets/integracoes/mandae.png" width="32" height="32" alt="Mandaê" title="Mandaê">&nbsp;
-      <img src="assets/integracoes/melhorenvio.png" width="32" height="32" alt="Melhor Envio" title="Melhor Envio">
-    </td>
-  </tr>
-  <tr>
-    <td><b>Atendimento e CRM</b></td>
-    <td>
-      <img src="assets/integracoes/whatsapp.png" width="32" height="32" alt="WhatsApp" title="WhatsApp">&nbsp;
-      <img src="assets/integracoes/twilio.png" width="32" height="32" alt="Twilio" title="Twilio">&nbsp;
-      <img src="assets/integracoes/kommo.png" width="32" height="32" alt="Kommo" title="Kommo">
-    </td>
-  </tr>
-  <tr>
-    <td><b>Marketing e conversões</b></td>
-    <td>
-      <img src="assets/integracoes/meta.png" width="32" height="32" alt="Meta Ads e Conversions API" title="Meta Ads e Conversions API">&nbsp;
-      <img src="assets/integracoes/googleads.png" width="32" height="32" alt="Google Ads" title="Google Ads">&nbsp;
-      <img src="assets/integracoes/googletag.svg" width="32" height="32" alt="Google Tag (conversões)" title="Google Tag (conversões)">&nbsp;
-      <img src="assets/integracoes/tiktok.png" width="32" height="32" alt="TikTok Ads" title="TikTok Ads">&nbsp;
-      <img src="assets/integracoes/chatgpt.png" width="32" height="32" alt="ChatGPT Ads" title="ChatGPT Ads">&nbsp;
-      <img src="assets/integracoes/cityads.png" width="32" height="32" alt="CityAds" title="CityAds">
-    </td>
-  </tr>
-  <tr>
-    <td><b>Arquivos</b></td>
-    <td>
-      <img src="assets/integracoes/googledrive.png" width="32" height="32" alt="Google Drive" title="Google Drive">
-    </td>
-  </tr>
-</table>
-
-<sub>Passe o mouse sobre um ícone para ver o nome.</sub>
+<p>
+  <img src="assets/cards/pagamentos.svg" width="380" alt="Pagamentos: e.Rede, Pagar.me, Getnet">
+  <img src="assets/cards/fiscal-erp.svg" width="380" alt="Fiscal e ERP: SEFAZ (NF-e), Bling, Omie">
+  <img src="assets/cards/ecommerce.svg" width="380" alt="E-commerce: Magento, Nuvemshop">
+  <img src="assets/cards/frete.svg" width="380" alt="Frete: Correios, Mandaê, Melhor Envio">
+  <img src="assets/cards/atendimento-crm.svg" width="380" alt="Atendimento e CRM: WhatsApp, Twilio, Kommo">
+  <img src="assets/cards/arquivos.svg" width="380" alt="Arquivos: Google Drive">
+  <img src="assets/cards/marketing.svg" width="380" alt="Marketing e conversões: Meta Ads e Conversions API, Google Ads, Google Tag, TikTok Ads, ChatGPT Ads, CityAds">
+</p>
 
 ### IA no desenvolvimento
 
-Já passei por várias ferramentas de IA para programar: **Claude Code**, **Codex**, **Cursor**, **Kiro**, **Grok**, **DeepSeek** e outras.
+<p>
+  <img src="assets/cards/ia.svg" width="380" alt="Agentes e ferramentas de IA: Claude Code, Codex, Cursor, Kiro, Grok, DeepSeek, GitHub Copilot">
+</p>
 
 A IA acelera a execução; as decisões e a validação ficam comigo.
 
