@@ -89,9 +89,3 @@ Meu jeito de trabalhar é medir antes de mexer: ler o slow log, comparar o antes
 <p>
   <img src="assets/cards/ia.svg" width="380" alt="Agentes e ferramentas de IA: Claude Code, Codex, Cursor, Kiro, Grok, DeepSeek, GitHub Copilot">
 </p>
-
----
-
-<p align="center">
-  <i>Aberto a conversas sobre oportunidades em desenvolvimento back-end e full stack.</i>
-</p>
