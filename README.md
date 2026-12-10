@@ -70,6 +70,7 @@ Meu jeito de trabalhar é medir antes de mexer: ler o slow log, comparar o antes
 ![PostgreSQL](assets/badges/postgresql.svg)
 ![Linux](assets/badges/linux.svg)
 ![Nginx](assets/badges/nginx.svg)
+![Docker](assets/badges/docker.svg)
 ![Git](assets/badges/git.svg)
 
 ### Integrações em que já trabalhei
