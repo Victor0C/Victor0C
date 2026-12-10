@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Desenvolvedor Full Stack</b><br>
-  Pagamentos, integrações e performance de banco de dados
+  <i>Software confiável não é sorte. É decisão de arquitetura.</i>
 </p>
 
 <p align="center">
