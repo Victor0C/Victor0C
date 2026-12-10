@@ -68,6 +68,7 @@ Meu jeito de trabalhar é medir antes de mexer: ler o slow log, comparar o antes
 **Arquitetura e padrões**
 
 ![Microsserviços](assets/badges/microsservicos.svg)
+![Monólitos](assets/badges/monolitos.svg)
 ![Clean Architecture](assets/badges/clean-architecture.svg)
 ![REST APIs](assets/badges/rest-apis.svg)
 ![WebSockets](assets/badges/websockets.svg)
