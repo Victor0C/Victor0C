@@ -65,6 +65,14 @@ Meu jeito de trabalhar é medir antes de mexer: ler o slow log, comparar o antes
 ![React Native](assets/badges/react-native.svg)
 ![Twig](assets/badges/twig.svg)
 
+**Arquitetura e padrões**
+
+![Microsserviços](assets/badges/microsservicos.svg)
+![Clean Architecture](assets/badges/clean-architecture.svg)
+![REST APIs](assets/badges/rest-apis.svg)
+![WebSockets](assets/badges/websockets.svg)
+![Mensageria e filas](assets/badges/mensageria.svg)
+
 **Dados e infraestrutura**
 
 ![MySQL](assets/badges/mysql.svg)
