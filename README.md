@@ -21,6 +21,13 @@ Tenho bastante estrada com integrações (gateways, NF-e, ERPs, e-commerce, fret
 
 Meu jeito de trabalhar é medir antes de mexer: ler o slow log, comparar o antes e o depois, e só subir a mudança quando um teste prova que o resultado continua o mesmo.
 
+### Formação
+
+<p>
+  <img src="assets/cards/formacao-bacharelado.svg" width="380" alt="Bacharelado em Sistemas de Informação, Centro Universitário de Excelência, concluído em 2025">
+  <img src="assets/cards/formacao-mba.svg" width="380" alt="MBA em Arquitetura de Software: Cloud, Dados e IA, Instituto Infnet, início em 2027">
+</p>
+
 ### Alguns resultados
 
 - ⚡ **Performance de MySQL:** consultas críticas que levavam segundos passaram a levar milissegundos (uma delas de **7,2 s para menos de 1 ms**), com índices validados por testes de equivalência.
@@ -82,13 +89,6 @@ Meu jeito de trabalhar é medir antes de mexer: ler o slow log, comparar o antes
 <p>
   <img src="assets/cards/ia.svg" width="380" alt="Agentes e ferramentas de IA: Claude Code, Codex, Cursor, Kiro, Grok, DeepSeek, GitHub Copilot">
 </p>
-
-A IA acelera a execução; as decisões e a validação ficam comigo.
-
-### Formação
-
-- 🎓 Bacharelado em Sistemas de Informação, Centro Universitário de Excelência (2025)
-- 📚 MBA em Arquitetura de Software: Cloud, Dados e IA, Instituto Infnet (início em 2027)
 
 ---
 
