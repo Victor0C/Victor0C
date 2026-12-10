@@ -46,6 +46,7 @@ Meu jeito de trabalhar é medir antes de mexer: ler o slow log, comparar o antes
 ![Express](assets/badges/express.svg)
 ![PHPUnit](assets/badges/phpunit.svg)
 ![Jest](assets/badges/jest.svg)
+![Testes automatizados](assets/badges/testes-automatizados.svg)
 ![OpenAPI](assets/badges/openapi.svg)
 ![Swagger](assets/badges/swagger.svg)
 ![NestJS](assets/badges/nestjs.svg)
@@ -73,15 +74,18 @@ Meu jeito de trabalhar é medir antes de mexer: ler o slow log, comparar o antes
 ![REST APIs](assets/badges/rest-apis.svg)
 ![WebSockets](assets/badges/websockets.svg)
 ![Mensageria e filas](assets/badges/mensageria.svg)
+![Webhooks](assets/badges/webhooks.svg)
 
 **Dados e infraestrutura**
 
 ![MySQL](assets/badges/mysql.svg)
 ![Redis](assets/badges/redis.svg)
 ![PostgreSQL](assets/badges/postgresql.svg)
+![MongoDB](assets/badges/mongodb.svg)
 ![Linux](assets/badges/linux.svg)
 ![Nginx](assets/badges/nginx.svg)
 ![Docker](assets/badges/docker.svg)
+![AWS](assets/badges/aws.svg)
 ![Git](assets/badges/git.svg)
 
 ### Integrações em que já trabalhei
@@ -91,9 +95,9 @@ Meu jeito de trabalhar é medir antes de mexer: ler o slow log, comparar o antes
   <img src="assets/cards/fiscal-erp.svg" width="380" alt="Fiscal e ERP: SEFAZ (NF-e), Bling, Omie">
   <img src="assets/cards/ecommerce.svg" width="380" alt="E-commerce: Magento, Nuvemshop">
   <img src="assets/cards/frete.svg" width="380" alt="Frete: Correios, Mandaê, Melhor Envio">
-  <img src="assets/cards/atendimento-crm.svg" width="380" alt="Atendimento e CRM: WhatsApp, Twilio, Kommo">
+  <img src="assets/cards/atendimento-crm.svg" width="380" alt="Atendimento, CRM e notificações: WhatsApp, Twilio, Kommo, Zendesk, Firebase">
   <img src="assets/cards/arquivos.svg" width="380" alt="Arquivos: Google Drive">
-  <img src="assets/cards/marketing.svg" width="380" alt="Marketing e conversões: Meta Ads e Conversions API, Google Ads, Google Tag, TikTok Ads, ChatGPT Ads, CityAds">
+  <img src="assets/cards/marketing.svg" width="380" alt="Marketing e conversões: Meta Ads e Conversions API, Google Ads, Google Tag, TikTok Ads, ChatGPT Ads, CityAds, Mautic">
 </p>
 
 ### IA no desenvolvimento
