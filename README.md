@@ -21,13 +21,6 @@ Tenho bastante estrada com integrações (gateways, NF-e, ERPs, e-commerce, fret
 
 Meu jeito de trabalhar é medir antes de mexer: ler o slow log, comparar o antes e o depois, e só subir a mudança quando um teste prova que o resultado continua o mesmo.
 
-### Formação
-
-<p>
-  <img src="assets/cards/formacao-bacharelado.svg" width="380" alt="Bacharelado em Sistemas de Informação, Centro Universitário de Excelência, concluído em 2025">
-  <img src="assets/cards/formacao-mba.svg" width="380" alt="MBA em Arquitetura de Software: Cloud, Dados e IA, Instituto Infnet, início em 2027">
-</p>
-
 ### Alguns resultados
 
 - ⚡ **Performance de MySQL:** consultas críticas que levavam segundos passaram a levar milissegundos (uma delas de **7,2 s para menos de 1 ms**), com índices validados por testes de equivalência.
@@ -35,6 +28,13 @@ Meu jeito de trabalhar é medir antes de mexer: ler o slow log, comparar o antes
 - 💳 **Pagamentos sem cobrança duplicada:** locks, chaves de idempotência, filas e webhooks com retentativa e tratamento de falhas (Redis, Horizon, Supervisor).
 - 🧾 **Fluxos fiscais resilientes:** diagnóstico de falhas de comunicação com a SEFAZ na emissão de NF-e, retransmissão segura dos XMLs assinados e tratamento de erros nos fluxos de devolução.
 - 🔁 **Deploy coordenado:** um fluxo de regularização de pagamentos levado para produção em 8 serviços, com testes de equivalência entre a versão antiga e a nova.
+
+### Formação
+
+<p>
+  <img src="assets/cards/formacao-bacharelado.svg" width="380" alt="Bacharelado em Sistemas de Informação, Centro Universitário de Excelência, concluído em 2025">
+  <img src="assets/cards/formacao-mba.svg" width="380" alt="MBA em Arquitetura de Software: Cloud, Dados e IA, Instituto Infnet, início em 2027">
+</p>
 
 ### Stack
 
