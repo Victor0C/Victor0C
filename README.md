@@ -46,6 +46,8 @@ Meu jeito de trabalhar é medir antes de mexer: ler o slow log, comparar o antes
 ![Express](assets/badges/express.svg)
 ![PHPUnit](assets/badges/phpunit.svg)
 ![Jest](assets/badges/jest.svg)
+![OpenAPI](assets/badges/openapi.svg)
+![Swagger](assets/badges/swagger.svg)
 ![NestJS](assets/badges/nestjs.svg)
 ![Java](assets/badges/java.svg)
 ![Spring Boot](assets/badges/spring-boot.svg)
