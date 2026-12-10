@@ -85,7 +85,7 @@ Meu jeito de trabalhar é medir antes de mexer: ler o slow log, comparar o antes
 ![Linux](assets/badges/linux.svg)
 ![Nginx](assets/badges/nginx.svg)
 ![Docker](assets/badges/docker.svg)
-![AWS](assets/badges/aws.svg)
+![AWS](assets/badges/aws-s3-cloudfront-emails.svg)
 ![Git](assets/badges/git.svg)
 
 ### Integrações em que já trabalhei
