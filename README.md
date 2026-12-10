@@ -6,9 +6,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/victorhugooc"><img src="https://img.shields.io/badge/LinkedIn-victorhugooc-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/Bahia-Brasil-009C3B?style=flat" alt="Bahia, Brasil">
-  <img src="https://img.shields.io/badge/Ingl%C3%AAs-avan%C3%A7ado-555?style=flat" alt="Inglês avançado">
+  <a href="https://www.linkedin.com/in/victorhugooc"><img src="assets/badges/linkedin.svg" alt="LinkedIn"></a>
+  <img src="assets/badges/bahia.svg" alt="Bahia, Brasil">
+  <img src="assets/badges/ingles.svg" alt="Inglês avançado">
 </p>
 
 ---
@@ -40,37 +40,37 @@ Meu jeito de trabalhar é medir antes de mexer: ler o slow log, comparar o antes
 
 **Back-end**
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
-![PHPUnit](https://img.shields.io/badge/PHPUnit-3C9CD7?style=flat)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=flat&logo=jest&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
-![Python](https://img.shields.io/badge/Python_(scripts)-3776AB?style=flat&logo=python&logoColor=white)
+![PHP](assets/badges/php.svg)
+![Laravel](assets/badges/laravel.svg)
+![Node.js](assets/badges/nodejs.svg)
+![Express](assets/badges/express.svg)
+![PHPUnit](assets/badges/phpunit.svg)
+![Jest](assets/badges/jest.svg)
+![NestJS](assets/badges/nestjs.svg)
+![Java](assets/badges/java.svg)
+![Spring Boot](assets/badges/spring-boot.svg)
+![Python](assets/badges/python-scripts.svg)
 
 **Front-end**
 
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Inertia.js](https://img.shields.io/badge/Inertia.js-9553E9?style=flat&logo=inertia&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Twig](https://img.shields.io/badge/Twig-6C8E23?style=flat&logo=symfony&logoColor=white)
+![Vue.js](assets/badges/vuejs.svg)
+![React](assets/badges/react.svg)
+![Next.js](assets/badges/nextjs.svg)
+![TypeScript](assets/badges/typescript.svg)
+![Inertia.js](assets/badges/inertiajs.svg)
+![Tailwind CSS](assets/badges/tailwind-css.svg)
+![Angular](assets/badges/angular.svg)
+![React Native](assets/badges/react-native.svg)
+![Twig](assets/badges/twig.svg)
 
 **Dados e infraestrutura**
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![MySQL](assets/badges/mysql.svg)
+![Redis](assets/badges/redis.svg)
+![PostgreSQL](assets/badges/postgresql.svg)
+![Linux](assets/badges/linux.svg)
+![Nginx](assets/badges/nginx.svg)
+![Git](assets/badges/git.svg)
 
 ### Integrações em que já trabalhei
 
