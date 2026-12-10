@@ -1,7 +1,7 @@
 <h1 align="center">Olá, eu sou o Victor Hugo 👋</h1>
 
 <p align="center">
-  <b>Desenvolvedor Full Stack</b> · PHP/Laravel · Vue · React · Node.js · TypeScript<br>
+  <b>Desenvolvedor Full Stack</b><br>
   Pagamentos, integrações e performance de banco de dados
 </p>
 
