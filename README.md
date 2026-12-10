@@ -15,9 +15,9 @@
 
 ### Sobre mim
 
-São mais de 2 anos colocando sistemas em produção, e a maior parte da minha experiência está em sistemas de pagamento: checkout de assinaturas, cobrança recorrente, retentativas e conciliação, em fluxos com cerca de **12 mil cobranças pagas por mês**.
+São cerca de 2 anos e meio colocando sistemas em produção, e a maior parte da minha experiência está em sistemas de pagamento: checkout de assinaturas, cobrança recorrente, retentativas e conciliação, em fluxos com cerca de **12 mil cobranças pagas por mês**.
 
-Tenho bastante estrada com integrações (gateways, NF-e, ERPs, e-commerce, transportadoras) e com investigação de causa raiz em produção, cruzando código, banco, logs e histórico do Git até achar o que realmente quebrou.
+Tenho bastante estrada com integrações (gateways, NF-e, ERPs, e-commerce, frete, CRM e plataformas de anúncios) e com investigação de causa raiz em produção, cruzando código, banco, logs e histórico do Git até achar o que realmente quebrou.
 
 Meu jeito de trabalhar é medir antes de mexer: ler o slow log, comparar o antes e o depois, e só subir a mudança quando um teste prova que o resultado continua o mesmo.
 
@@ -39,6 +39,10 @@ Meu jeito de trabalhar é medir antes de mexer: ler o slow log, comparar o antes
 ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
 ![PHPUnit](https://img.shields.io/badge/PHPUnit-3C9CD7?style=flat)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat&logo=jest&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Python](https://img.shields.io/badge/Python_(scripts)-3776AB?style=flat&logo=python&logoColor=white)
 
 **Front-end**
 
@@ -48,6 +52,9 @@ Meu jeito de trabalhar é medir antes de mexer: ler o slow log, comparar o antes
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![Inertia.js](https://img.shields.io/badge/Inertia.js-9553E9?style=flat&logo=inertia&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Twig](https://img.shields.io/badge/Twig-6C8E23?style=flat&logo=symfony&logoColor=white)
 
 **Dados e infraestrutura**
 
@@ -58,7 +65,68 @@ Meu jeito de trabalhar é medir antes de mexer: ler o slow log, comparar o antes
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-**Integrações em que já trabalhei:** e.Rede, Pagar.me (cartão e PIX), Getnet, SEFAZ (NF-e), Bling, Omie, Magento, Nuvemshop, Mandaê, Correios, Twilio (WhatsApp) e Meta Conversions API.
+### Integrações em que já trabalhei
+
+<table>
+  <tr>
+    <td><b>Pagamentos</b></td>
+    <td>
+      <img src="assets/integracoes/erede.png" width="32" height="32" alt="e.Rede" title="e.Rede">&nbsp;
+      <img src="assets/integracoes/pagarme.png" width="32" height="32" alt="Pagar.me (cartão e PIX)" title="Pagar.me (cartão e PIX)">&nbsp;
+      <img src="assets/integracoes/getnet.png" width="32" height="32" alt="Getnet" title="Getnet">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Fiscal e ERP</b></td>
+    <td>
+      <img src="assets/integracoes/sefaz.png" width="32" height="32" alt="SEFAZ (NF-e)" title="SEFAZ (NF-e)">&nbsp;
+      <img src="assets/integracoes/bling.png" width="32" height="32" alt="Bling" title="Bling">&nbsp;
+      <img src="assets/integracoes/omie.png" width="32" height="32" alt="Omie" title="Omie">
+    </td>
+  </tr>
+  <tr>
+    <td><b>E-commerce</b></td>
+    <td>
+      <img src="assets/integracoes/magento.svg" width="32" height="32" alt="Magento" title="Magento">&nbsp;
+      <img src="assets/integracoes/nuvemshop.png" width="32" height="32" alt="Nuvemshop" title="Nuvemshop">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Frete</b></td>
+    <td>
+      <img src="assets/integracoes/correios.png" width="32" height="32" alt="Correios" title="Correios">&nbsp;
+      <img src="assets/integracoes/mandae.png" width="32" height="32" alt="Mandaê" title="Mandaê">&nbsp;
+      <img src="assets/integracoes/melhorenvio.png" width="32" height="32" alt="Melhor Envio" title="Melhor Envio">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Atendimento e CRM</b></td>
+    <td>
+      <img src="assets/integracoes/whatsapp.png" width="32" height="32" alt="WhatsApp" title="WhatsApp">&nbsp;
+      <img src="assets/integracoes/twilio.png" width="32" height="32" alt="Twilio" title="Twilio">&nbsp;
+      <img src="assets/integracoes/kommo.png" width="32" height="32" alt="Kommo" title="Kommo">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Marketing e conversões</b></td>
+    <td>
+      <img src="assets/integracoes/meta.png" width="32" height="32" alt="Meta Ads e Conversions API" title="Meta Ads e Conversions API">&nbsp;
+      <img src="assets/integracoes/googleads.png" width="32" height="32" alt="Google Ads" title="Google Ads">&nbsp;
+      <img src="assets/integracoes/googletag.svg" width="32" height="32" alt="Google Tag (conversões)" title="Google Tag (conversões)">&nbsp;
+      <img src="assets/integracoes/tiktok.png" width="32" height="32" alt="TikTok Ads" title="TikTok Ads">&nbsp;
+      <img src="assets/integracoes/chatgpt.png" width="32" height="32" alt="ChatGPT Ads" title="ChatGPT Ads">&nbsp;
+      <img src="assets/integracoes/cityads.png" width="32" height="32" alt="CityAds" title="CityAds">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Arquivos</b></td>
+    <td>
+      <img src="assets/integracoes/googledrive.png" width="32" height="32" alt="Google Drive" title="Google Drive">
+    </td>
+  </tr>
+</table>
+
+<sub>Passe o mouse sobre um ícone para ver o nome.</sub>
 
 ### IA no desenvolvimento
 
